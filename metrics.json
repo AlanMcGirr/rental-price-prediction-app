@@ -1,0 +1,9 @@
+{
+  "model": "XGBoost Regressor (tuned), scikit-learn pipeline",
+  "target": "log_price",
+  "test_rmse_log": 0.48081929812493246,
+  "test_mae_log": 0.3656477441926015,
+  "test_r2": 0.5499794772012148,
+  "n_train": 59288,
+  "n_test": 14823
+}
